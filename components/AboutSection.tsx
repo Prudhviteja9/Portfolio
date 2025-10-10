@@ -2,17 +2,80 @@ import React from "react"
 import Image from "next/image"
 
 const skills = [
-  { skill: "HTML" },
-  { skill: "CSS" },
-  { skill: "JavaScript" },
-  { skill: "TypeScript" },
-  { skill: "Python" },
-  { skill: "React" },
-  { skill: "Next.js" },
-  { skill: "Tailwind CSS" },
-  { skill: "Git" },
-  { skill: "GitHub" },
-  { skill: "Jupyter Notebooks" },
+  // 🔹 Core Programming & Development
+{ skill: "Python" },
+{ skill: "SQL" },
+{ skill: "JavaScript" },
+{ skill: "TypeScript" },
+{ skill: "React" },
+{ skill: "Next.js" },
+{ skill: "Tailwind CSS" },
+{ skill: "HTML" },
+{ skill: "CSS" },
+{ skill: "Git" },
+{ skill: "GitHub" },
+{ skill: "Jupyter Notebooks" },
+{ skill: "Streamlit" },
+{ skill: "Flask" },
+{ skill: "FastAPI" },
+{ skill: "REST APIs" },
+{ skill: "Docker" },
+
+// 🔹 Machine Learning, AI & Data Science
+{ skill: "Machine Learning" },
+{ skill: "Deep Learning" },
+{ skill: "Natural Language Processing (NLP)" },
+{ skill: "Retrieval-Augmented Generation (RAG)" },
+{ skill: "Prompt Engineering" },
+{ skill: "LangChain" },
+{ skill: "OpenAI API" },
+{ skill: "Scikit-Learn" },
+{ skill: "TensorFlow" },
+{ skill: "PyTorch" },
+{ skill: "Pandas" },
+{ skill: "NumPy" },
+{ skill: "Matplotlib" },
+{ skill: "Seaborn" },
+{ skill: "Data Visualization" },
+
+// 🔹 Analytics & Business Intelligence
+{ skill: "Tableau" },
+{ skill: "Power BI" },
+{ skill: "Data Modeling" },
+{ skill: "ETL (Extract, Transform, Load)" },
+{ skill: "Exploratory Data Analysis (EDA)" },
+{ skill: "A/B Testing" },
+{ skill: "Excel (Advanced Analytics)" },
+{ skill: "Power Query" },
+{ skill: "KPI Dashboards" },
+{ skill: "Business Intelligence" },
+
+// 🔹 Forecasting, Statistics & Finance
+{ skill: "Time Series Forecasting" },
+{ skill: "Time Series Analysis" },
+{ skill: "Financial Forecasting" },
+{ skill: "Scenario Modeling" },
+{ skill: "Profitability Analysis" },
+{ skill: "Cost Optimization" },
+{ skill: "Investment Analysis" },
+{ skill: "Revenue Modeling" },
+{ skill: "Budgeting & Financial Planning" },
+{ skill: "Financial Modeling (Excel / Python)" },
+{ skill: "Corporate Finance" },
+{ skill: "Descriptive & Predictive Analytics" },
+
+// 🔹 Cloud & Deployment
+{ skill: "Google Cloud Platform (GCP)" },
+{ skill: "Amazon Web Services (AWS)" },
+
+// 🔹 Data & Algorithmic Fundamentals
+{ skill: "Algorithms" },
+{ skill: "Data Structures" },
+{ skill: "PostgreSQL" },
+{ skill: "MySQL" },
+{ skill: "Database Design" },
+{ skill: "Data Pipelines" }
+
 ]
 
 const AboutSection = () => {
@@ -30,24 +93,20 @@ const AboutSection = () => {
               Get to know me!
             </h1>
             <p>
-              Hi, my name is Hosna and I am a{" "}
+              Hi, my name is Prudhvi Teja Yedla and I am a{" "}
               <span className="font-bold">{"highly ambitious"}</span>,
               <span className="font-bold">{" self-motivated"}</span>, and
-              <span className="font-bold">{" driven"}</span> software engineer
-              based in Los Angeles, CA.
+              <span className="font-bold">{" driven"}</span> Data Analyst / AI Developer
+              passionate about turning data and AI into impactful business solutions
             </p>
             <br />
             <p>
-              I graduated from California State University, Northridge in 2019
-              with a BS in Computer Engineering and have been working in the
-              field ever since.
+              I graduated from Florida Atlantic University in 2025 with an MS in Data Science & Analytics and have been building data and AI applications ever since.
             </p>
             <br />
             <p>
-              I have a wide range of hobbies and passions that keep me busy.
-              From reading, playing sports, traveling, to making YouTube videos,
-              I am always seeking new experiences and love to keep myself
-              engaged and learning new things.
+              I have a wide range of hobbies and passions that keep me energized. Whether I’m experimenting with AI projects, diving into analytics, exploring new places, or creating digital content, I’m always 
+              curious and love pushing myself to learn and grow.
             </p>
             <br />
             <p>
@@ -75,13 +134,6 @@ const AboutSection = () => {
                 )
               })}
             </div>
-            <Image
-              src="/hero-image.png"
-              alt=""
-              width={325}
-              height={325}
-              className="hidden md:block md:relative md:bottom-4 md:left-32 md:z-0"
-            />
           </div>
         </div>
       </div>
