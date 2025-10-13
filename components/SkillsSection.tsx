@@ -8,11 +8,6 @@ type SkillBuckets = Record<string, Skill[]>;
 const SKILLS: SkillBuckets = {
   "Programming & Frontend": [
     { name: "Python", level: 90 },
-    { name: "JavaScript", level: 70 },
-    { name: "TypeScript", level: 65 },
-    { name: "React", level: 70 },
-    { name: "Next.js", level: 65 },
-    { name: "Tailwind CSS", level: 75 },
     { name: "HTML", level: 80 },
     { name: "CSS", level: 75 },
     { name: "Git", level: 85 },

@@ -5,13 +5,6 @@ const skills = [
   // 🔹 Core Programming & Development
 { skill: "Python" },
 { skill: "SQL" },
-{ skill: "JavaScript" },
-{ skill: "TypeScript" },
-{ skill: "React" },
-{ skill: "Next.js" },
-{ skill: "Tailwind CSS" },
-{ skill: "HTML" },
-{ skill: "CSS" },
 { skill: "Git" },
 { skill: "GitHub" },
 { skill: "Jupyter Notebooks" },
